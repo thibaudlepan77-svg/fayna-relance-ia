@@ -24,6 +24,6 @@
   "homepage": "https://github.com/thibaudlepan77-svg/fayna-relance-ia#readme",
   "devDependencies": {
     "jsdom": "^30.0.1",
-    "vercel": "^59.0.0"
+    "vercel": "^68.5.0"
   }
 }
